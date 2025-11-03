@@ -1,0 +1,1 @@
+# forensics-tryhackme-writeup
